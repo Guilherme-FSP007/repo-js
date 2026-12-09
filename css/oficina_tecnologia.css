@@ -1,0 +1,175 @@
+body {
+    font-family: 'Times New Roman', Times, serif;
+    background-color: #faf7f1;
+    margin: 0px;
+}
+
+.section {
+    background-color: #ecebe2;
+    border-radius: 20px;
+    margin: 30px;
+    margin-left: 90px;
+
+}
+
+header {
+    background-color: #173d37;
+    padding-left: 360px;
+    padding-right: 360px;
+    padding-top: 25px;
+    padding-bottom: 25px;
+    text-align: center;
+}
+
+h1 {
+    color: white;
+    font-weight: 100;
+}
+
+p {
+    color: white;
+}
+
+form {
+    padding: 20px;
+    margin: 30px;
+    background-color: white;
+    margin-left: 90px;
+    border: 1px solid #bbb;
+    border-radius: 20px;
+}
+
+input:focus,
+select:focus,
+textarea:focus {
+    outline: none;
+    border: 1px solid #4a90e2;
+}
+
+input[type="text"],
+select,
+textarea {
+    width: 100%;
+    padding: 10px;
+    margin-top: 6px;
+    margin-bottom: 20px;
+    background-color: #faf7f1;
+    border: 1px solid #bbb;
+    border-radius: 6px;
+
+    box-sizing: border-box;
+}
+
+button {
+    padding: 10px 20px;
+
+    border: none;
+    border-radius: 6px;
+
+    cursor: pointer;
+
+    font-size: 16px;
+    color: white;
+    background-color: #173d37;
+    margin-right: 10px;
+}
+
+.black {
+    color: black;
+}
+
+.img {
+    width: 40px;
+    height: 40px;
+}
+
+.top {
+    background-color: #f5ccb4;
+}
+
+.top1 {
+    background-color: #d5e6b8;
+}
+
+.top2 {
+    background-color: #ded4ec;
+}
+
+.top3 {
+    width: 200px;
+    text-align: left;
+    border-radius: 10px;
+    padding-left: 20px;
+    padding-right: 80px;
+    padding-top: 5px;
+    padding-bottom: 5px;
+    margin: 20px;
+}
+
+
+.f {
+    flex: 1;
+}
+
+.s {
+    margin-left: 20px;
+}
+.oficinas {
+
+    display: flex;
+    
+}
+
+.oficinas1 {
+    text-align: left;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-direction: row;
+    min-height: 180px;
+}
+
+.lima {
+    height: 5px;
+    color: #d3e7a3;
+    background-color: #d3e7a3;
+    font-size: xx-small;
+}
+
+.lima1 {
+    color: #d3e7a3;
+}
+
+
+
+.sec1 {
+    background-color: #173d37;
+    padding-left: 360px;
+    padding-right: 360px;
+    padding-top: 25px;
+    padding-bottom: 25px;
+    text-align: center;
+
+}
+
+.lima2 {
+    color: #173d37;
+    text-align: center;
+
+}
+
+.tam {
+    font-size: xx-large;
+}
+
+.tam1 {
+    margin-left: 90px;
+    font-size: xx-large;
+
+
+}
+
+.tam3 {
+    font-weight: bold;
+}

@@ -1,0 +1,85 @@
+<!--Cadastro de Produto-->
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta nome="viewport" content="widht=device-width, initial-scale=1.0">
+    <title>Cadastro de Produto</title>
+    <link rel="stylesheet" href="C:\Users\AULA\Desktop\back-end\css\CadastroDeProduto.css">
+
+</head>
+
+<body>
+    <header>
+        <div class="center-title">
+            <h1>Cadastro de Produto</h1>
+        </div>
+    </header>
+
+    <main>
+        <div class="center-title">
+            <h2>Cadastre seu produto aqui!</h2>
+        </div>
+
+        <div class="center-title">
+            <img src="C:\Users\AULA\Desktop\back-end\img\LogoBaleia.png" width="150">
+        </div>
+
+        <br>
+
+        <fieldset>
+
+            <div>
+
+                <p>
+                    <label for="Nome do produto">Nome do produto</label><br>
+                    <input type="text" id="produto" maxlength="50" placeholder="Ex: Caderno universitário" required><br>
+                </p>
+
+                <label for="Preço">Preço (R$)</label><br>
+                <input type="number" step="0.1" min="0" id="preco" placeholder="Ex: 41.5" required><br>
+                </p>
+
+                <p>
+                    <label for="Quantidade em estoque">Quantidade em estoque</label><br>
+                    <input type="number" min="0" id="estoque" placeholder="Ex: 8"  required><br>
+                </p>
+
+                <p>
+                    <label for="Descrição">Descrição (opcional)</label><br>
+                    <input type="text" id="descricao"><br>
+                </p>
+
+                <p>
+                    <label for="Data">Data</label><br>
+                    <input type="date" id="data" required>
+
+                <p>
+
+                <p>
+                    <label for="Categoria">Categoria</label><br>
+                    <select id="Categoria" name="categoria">
+                        <option value="">Selecione uma categoria</option>
+                        <opttion value="informatica">Informática</opttion>
+                        <option value="eletronicos">Eletrônicos</option>
+                        <option value="alimentos">Alimentos</option>
+                        <option value="limpeza">Limpeza</option>
+                        <option value="outros">Outros</option>
+                    </select><br>
+                </p>
+
+                <br>
+
+                <p>
+                <div class="center-title">
+                    <button type="submit">Cadastrar produto</button>
+                </div>
+                </p>
+            </div>
+
+        </fieldset>
+
+    </main>
+
+</body>
