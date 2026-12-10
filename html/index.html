@@ -1,32 +1,31 @@
 <!DOCTYPE html>
 <html lang="pt-BR">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Minha primeira página</title>
-    <link rel="stylesheet" href="style.css">
-</head>
-<body>
-    <h1>Bem-vindo!</h1>
-    <p>Esta é a minha primeira página</p>
-    <div> 
-        <label for="email">E-mail:</label><br>
-            <input type="email" id="email"
-            placeholder="aluno@exemplo.com"
-            autocomplete="username" required>
-    </div>
-    <div>
-        <label for="descricao">Descrição do produto:</label><br>
-        <textarea
-         name="descricao" 
-         id="descricao"
-         rows="4"
-         cols="40"
-         placeholder="Digite a descricão do produto..."
-         ></textarea>
-    </div>
-    <div>   
-        
-    </div>
-</body>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Mensagem personalizada</title>
+    <link rel="stylesheet" href="C:\Users\AULA\Desktop\dev\repo-js\css\style.css" />
+  </head>
+
+  <body>
+    <main class="container">
+      <section>
+      <h1>Meu primeiro JavaScript</h1>
+      <p class="subtitulo">Digite seu nome e clique no botão.</p>
+      </section>
+      <form id="form-nome">
+        <label for="input-nome">Seu nome</label>
+        <div class="formulario">
+          <input id="input-nome" type="text" placeholder="Digite seu nome" />
+          <button type="submit">Enviar</button>
+        </div>
+      </form>
+
+      <p id="mensagem1" class="mensagem"></p>
+    </main>
+
+    <script src="C:\Users\AULA\Desktop\dev\repo-js\js\app.js"></script>
+    <script src="js/guia-javascript.js"></script>
+   <script src="js/atividade.js"></script>
+  </body>
 </html>
