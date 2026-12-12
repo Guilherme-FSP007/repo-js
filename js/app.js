@@ -1,4 +1,4 @@
-/* const titulo = document.querySelector("h1");
+const titulo = document.querySelector("h1");
 
 if (titulo) {
     titulo.textContent = "Olá Guilherme";
@@ -20,7 +20,9 @@ if (apw) {
 
 if (tituloTeste) {
     tituloTeste.textContent = "Título teste alterado pelo JavaScript";
-} */
+
+
+// parte nova
 
 const formulario = document.querySelector("#form-nome");
 const inputNome = document.querySelector("#input-nome");
