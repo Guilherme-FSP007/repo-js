@@ -46,10 +46,10 @@ function verificarFrequencia(faltas) {
     let dias = "";
 
     if (faltas <= 5) {
-    dias <= "Frequência regular"
+    dias = "Frequência regular"
     }
     if (faltas > 5) {
-    dias <= "Frequência Baixa"
+    dias = "Frequência Baixa"
     }
     return dias;
 }
@@ -66,7 +66,7 @@ function processarCadastro() {
     const faltas = Number(inputFaltas.value);
 
     if(validarCampos(nome, idade, prova1, prova2, prova3, faltas) === false){
-        return "teste";
+        return "Falta preencher algum campo!";
     }
 
     const media = calcularMedia(prova1, prova2, prova3);
@@ -107,7 +107,12 @@ function processarCadastro() {
 
 }
 
+function mostrarResultado(){
+    return processarCadastro();
+}
+
 formulario.addEventListener("submit", function (evento) {
     evento.preventDefault();
-    alert(processarCadastro());
+    alert(mostrarResultado());
 });
+
