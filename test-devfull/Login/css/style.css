@@ -1,28 +1,29 @@
 body {
     font-family: 'Times New Roman', Times, serif;
-    background-color: #faf7f1;
+    background-color: #1b1e39;
     margin: 0px;
 }
 
 form {
-    padding: 20px;
-    margin: 30px;
-    background-color: white;
-    margin-left: 90px;
-    border: 1px solid #bbb;
+    padding: 100px;
+    padding-bottom: 50px;
+    padding-top: 50px;
+    margin: 50px;
+    background-color: #25282c;
+    border: 1px solid #ffffff;
     border-radius: 20px;
 }
 
-input[type="text"],
-[type="number"],
+input[type="password"],
+[type="email"],
 select,
 textarea {
     width: 100%;
     padding: 10px;
     margin-top: 6px;
     margin-bottom: 20px;
-    background-color: #faf7f1;
-    border: 1px solid #bbb;
+    background-color: #25282c;
+    border: 1px solid #ffffff;
     border-radius: 6px;
 
     box-sizing: border-box;
@@ -30,7 +31,7 @@ textarea {
 
 button {
     padding: 10px 20px;
-
+    text-align: center;
     border: none;
     border-radius: 6px;
 
@@ -38,17 +39,32 @@ button {
 
     font-size: 16px;
     color: white;
-    background-color: #642be8;
+    background-color: #008746;
     margin-right: 10px;
 }
 
 h1 {
     text-align: center;
+    font-size: xx-large;
     font-style: italic;
-color: #7a0ffc;
+color: white;
 }
 
 .text {
+    color:white;
     font-size: larger;
     font-weight: 500;
+}
+
+.text1 {
+    color:white;
+}
+
+.center {
+    text-align: center;
+
+}
+p {
+    color: white;
+    font-weight: bold;
 }
